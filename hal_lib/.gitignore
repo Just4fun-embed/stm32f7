@@ -1,0 +1,7 @@
+cmsis/
+Inc/
+Src/
+output/
+
+*.tags
+*.swp
